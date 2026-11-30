@@ -75,7 +75,7 @@
 
   /* Staggered reveal (Transitions.dev). --stagger-stagger is the gap
      between items so the cascade reads top to bottom, left to right. */
-  --stagger-dur: 500ms;
+  --stagger-dur: 350ms;
   --stagger-distance: 12px;
   --stagger-stagger: 40ms;
   --stagger-blur: 3px;
@@ -356,22 +356,42 @@ html:has([data-case-study="campaign-manager"]) {
       light-dark(transparent, color-mix(in oklab, var(--nav-ink) 42%, transparent));
   }
 
-  .project-nav a:is(:hover, :focus-visible) .palette-strategy-collection {
+  .project-nav a:focus-visible .palette-strategy-collection {
     --canvas: var(--strategy-canvas-day);
     --ink: var(--strategy-ink-day);
     --muted: var(--strategy-ink-day);
   }
 
-  .project-nav a:is(:hover, :focus-visible) .palette-post-office {
+  .project-nav a:focus-visible .palette-post-office {
     --canvas: var(--post-office-canvas-day);
     --ink: var(--post-office-ink-day);
     --muted: var(--post-office-ink-day);
   }
 
-  .project-nav a:is(:hover, :focus-visible) .palette-campaign-manager {
+  .project-nav a:focus-visible .palette-campaign-manager {
     --canvas: var(--campaign-canvas-day);
     --ink: var(--campaign-ink-day);
     --muted: var(--campaign-ink-day);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .project-nav a:hover .palette-strategy-collection {
+      --canvas: var(--strategy-canvas-day);
+      --ink: var(--strategy-ink-day);
+      --muted: var(--strategy-ink-day);
+    }
+
+    .project-nav a:hover .palette-post-office {
+      --canvas: var(--post-office-canvas-day);
+      --ink: var(--post-office-ink-day);
+      --muted: var(--post-office-ink-day);
+    }
+
+    .project-nav a:hover .palette-campaign-manager {
+      --canvas: var(--campaign-canvas-day);
+      --ink: var(--campaign-ink-day);
+      --muted: var(--campaign-ink-day);
+    }
   }
 
   /* The toggle renders both faces and lets CSS pick one, so the correct icon is
@@ -388,12 +408,22 @@ html:has([data-case-study="campaign-manager"]) {
     display: none;
   }
 
-  button:is(:hover, :focus-visible) > svg.theme-face-sun {
+  button:focus-visible > svg.theme-face-sun {
     display: none;
   }
 
-  button:is(:hover, :focus-visible) > svg.theme-face-moon {
+  button:focus-visible > svg.theme-face-moon {
     display: block;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    button:hover > svg.theme-face-sun {
+      display: none;
+    }
+
+    button:hover > svg.theme-face-moon {
+      display: block;
+    }
   }
 
   @media (prefers-color-scheme: dark) {
@@ -405,12 +435,22 @@ html:has([data-case-study="campaign-manager"]) {
       display: block;
     }
 
-    html:not(.theme-light) button:is(:hover, :focus-visible) > svg.theme-face-sun {
+    html:not(.theme-light) button:focus-visible > svg.theme-face-sun {
       display: block;
     }
 
-    html:not(.theme-light) button:is(:hover, :focus-visible) > svg.theme-face-moon {
+    html:not(.theme-light) button:focus-visible > svg.theme-face-moon {
       display: none;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      html:not(.theme-light) button:hover > svg.theme-face-sun {
+        display: block;
+      }
+
+      html:not(.theme-light) button:hover > svg.theme-face-moon {
+        display: none;
+      }
     }
   }
 
@@ -422,12 +462,22 @@ html:has([data-case-study="campaign-manager"]) {
     display: block;
   }
 
-  html.theme-dark button:is(:hover, :focus-visible) > svg.theme-face-sun {
+  html.theme-dark button:focus-visible > svg.theme-face-sun {
     display: block;
   }
 
-  html.theme-dark button:is(:hover, :focus-visible) > svg.theme-face-moon {
+  html.theme-dark button:focus-visible > svg.theme-face-moon {
     display: none;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    html.theme-dark button:hover > svg.theme-face-sun {
+      display: block;
+    }
+
+    html.theme-dark button:hover > svg.theme-face-moon {
+      display: none;
+    }
   }
 
   /* Items start translated down + blurred + invisible when nested in a
@@ -562,7 +612,7 @@ html:has([data-case-study="campaign-manager"]) {
   }
 
   .shot-dialog.is-exit-image {
-    transition: background-color 560ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition: background-color 350ms cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   .shot-dialog.is-enter-play,
@@ -581,7 +631,7 @@ html:has([data-case-study="campaign-manager"]) {
   }
 
   .shot-dialog.is-exit-image .shot-chrome {
-    transition: opacity 560ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition: opacity 350ms cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   .shot-dialog.is-enter-play .shot-chrome,
@@ -619,16 +669,16 @@ html:has([data-case-study="campaign-manager"]) {
     transform: none;
     opacity: 1;
     transition:
-      transform 560ms cubic-bezier(0.22, 1, 0.36, 1),
-      border-radius 560ms cubic-bezier(0.22, 1, 0.36, 1),
-      opacity 560ms cubic-bezier(0.22, 1, 0.36, 1);
+      transform 350ms cubic-bezier(0.22, 1, 0.36, 1),
+      border-radius 350ms cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 350ms cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   .shot-dialog.is-exit-image .shot-hero {
     opacity: 0;
     transform: none;
     border-radius: 1.5rem;
-    transition: opacity 560ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition: opacity 350ms cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   .shot-dialog.is-enter-prep,
@@ -667,6 +717,11 @@ html:has([data-case-study="campaign-manager"]) {
     color: var(--espresso);
     cursor: pointer;
     box-shadow: none;
+    transition: scale 100ms ease;
+  }
+
+  .shot-dialog-control:active:not(:disabled) {
+    scale: 0.97;
   }
 
   .shot-notes {
@@ -674,19 +729,19 @@ html:has([data-case-study="campaign-manager"]) {
     position: relative;
     flex: 0 0 auto;
     align-self: stretch;
-    width: 0;
+    width: var(--shot-notes-width);
+    margin-inline-end: calc(var(--shot-notes-width) * -1);
     overflow: hidden;
     pointer-events: none;
     background: var(--canvas);
     color: var(--ink);
-    transform: translateX(0);
-    transition:
-      width 320ms cubic-bezier(0.22, 1, 0.36, 1),
-      transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+    transform: translateX(100%);
+    transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   .shot-notes.is-open {
-    width: var(--shot-notes-width);
+    margin-inline-end: 0;
+    transform: translateX(0);
     pointer-events: auto;
   }
 
@@ -698,7 +753,7 @@ html:has([data-case-study="campaign-manager"]) {
   .shot-dialog.is-exit-image .shot-notes.is-open {
     transform: translateX(100%);
     pointer-events: none;
-    transition: transform 560ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   .shot-notes-inner {
@@ -740,11 +795,17 @@ html:has([data-case-study="campaign-manager"]) {
       background-color 150ms ease;
   }
 
-  .shot-notes-handle:hover::after,
   .shot-notes-handle:focus-visible::after,
   .shot-notes.is-resizing .shot-notes-handle::after {
     width: 2px;
     background: var(--accent);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .shot-notes-handle:hover::after {
+      width: 2px;
+      background: var(--accent);
+    }
   }
 
   .shot-note-caption {
@@ -770,9 +831,14 @@ html:has([data-case-study="campaign-manager"]) {
     margin-top: 0.35em;
   }
 
-  .shot-note-caption:hover,
   .shot-note-caption.is-current {
     opacity: 1;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .shot-note-caption:hover {
+      opacity: 1;
+    }
   }
 
   .shot-note-caption.is-current {
@@ -959,7 +1025,7 @@ html:has([data-case-study="campaign-manager"]) {
     )
     .entry-stage {
     translate: 0 100%;
-    transition: translate 720ms cubic-bezier(0.32, 0, 0.67, 0);
+    transition: translate 400ms var(--stagger-ease);
   }
 
   .monogram-entry:is(
@@ -1100,8 +1166,14 @@ html:has([data-case-study="campaign-manager"]) {
   }
 
   /* Enlarges slightly under the cursor, which is also when the drift stops. */
-  .entry-seat:is(:hover, :focus-visible) {
+  .entry-seat:focus-visible {
     scale: 1.1;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .entry-seat:hover {
+      scale: 1.1;
+    }
   }
 
   .entry-seat.is-held,

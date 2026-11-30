@@ -128,7 +128,7 @@ function PasswordForm({
           onClick={onDismiss}
           disabled={pending}
           aria-label="Close"
-          className="text-ink hover:bg-ink/8 grid size-8 cursor-pointer place-items-center rounded-full transition-colors disabled:opacity-70"
+          className="text-ink hover:bg-ink/8 grid size-8 cursor-pointer place-items-center rounded-full transition-[colors,transform] active:scale-[0.97] active:duration-100 disabled:opacity-70"
         >
           <CloseIcon className="size-4" />
         </button>
@@ -182,7 +182,7 @@ function PasswordForm({
           onClick={toggleReveal}
           aria-label={revealed ? "Hide password" : "Show password"}
           aria-pressed={revealed}
-          className="text-ink hover:bg-ink/8 group absolute top-1/2 right-1.5 grid size-8 -translate-y-1/2 cursor-pointer place-items-center rounded-full transition-colors"
+          className="text-ink hover:bg-ink/8 group absolute top-1/2 right-1.5 grid size-8 -translate-y-1/2 cursor-pointer place-items-center rounded-full transition-[colors,transform] active:scale-[0.97] active:duration-100"
         >
           {revealed ? (
             <EyeIcon className="size-4" />
@@ -211,7 +211,7 @@ function PasswordForm({
       <button
         type="submit"
         disabled={pending}
-        className="bg-ink text-canvas hover:bg-ink/85 mt-8 flex h-12 w-fit cursor-pointer items-center gap-2 rounded-full px-5 font-medium transition-colors disabled:cursor-wait disabled:opacity-70"
+        className="bg-ink text-canvas hover:bg-ink/85 mt-8 flex h-12 w-fit cursor-pointer items-center gap-2 rounded-full px-5 font-medium transition-[colors,transform] active:scale-[0.97] active:duration-100 disabled:cursor-wait disabled:opacity-70"
       >
         <span className="translate-y-[1px]">
           {pending ? "Opening…" : `Open ${study.title}`}

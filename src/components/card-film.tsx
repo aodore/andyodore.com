@@ -31,7 +31,7 @@ export function CardFilm({ src, priority }: { src: string; priority?: boolean })
       autoPlay
       preload={priority ? "auto" : "metadata"}
       aria-hidden
-      className="absolute inset-0 size-full object-cover object-center motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.03]"
+      className="absolute inset-0 size-full object-cover object-center motion-safe:transition-transform motion-safe:duration-250 motion-safe:group-hover:scale-[1.03]"
     />
   );
 }

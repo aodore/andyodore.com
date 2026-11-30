@@ -10,7 +10,7 @@ export function ExperienceToggle() {
     <button
       type="button"
       onClick={changeExperience}
-      className="hover:bg-ink/8 group relative grid size-8 cursor-pointer place-items-center rounded-full transition-colors"
+      className="hover:bg-ink/8 group relative grid size-8 cursor-pointer place-items-center rounded-full transition-[colors,transform] active:scale-[0.97] active:duration-100"
     >
       <span
         aria-hidden

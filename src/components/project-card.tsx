@@ -37,7 +37,7 @@ export function ProjectCard({
             // Same as the case-study shots: Next's optimizer was recompressing
             // the card photos and softening the type on the screens.
             unoptimized
-            className="object-cover object-center motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.03]"
+            className="object-cover object-center motion-safe:transition-transform motion-safe:duration-250 motion-safe:group-hover:scale-[1.03]"
           />
         )}
         {isGatedWorkSlug(study.slug) && <PasswordBadge />}

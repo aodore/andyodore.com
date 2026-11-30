@@ -53,7 +53,7 @@ type Presence =
   | "exit-image";
 
 const SLIDE_MS = 480;
-const LIFT_MS = 560;
+const LIFT_MS = 350;
 const DRAG_PX = 48;
 const NOTES_MIN = 256;
 
@@ -528,7 +528,7 @@ export function PresentationLaunch() {
       type="button"
       onClick={open}
       aria-label="Open presentation"
-      className="bg-accent text-ink group relative hidden size-11 cursor-pointer place-items-center rounded-full motion-safe:transition-transform motion-safe:duration-300 md:grid xl:size-14"
+      className="bg-accent text-ink group relative hidden size-11 cursor-pointer place-items-center rounded-full motion-safe:transition-transform motion-safe:duration-300 motion-safe:active:scale-[0.97] motion-safe:active:duration-100 md:grid xl:size-14"
     >
       <PresentationIcon className="size-4 xl:size-6" />
       <span
@@ -659,7 +659,7 @@ export function ShotTrigger({
           <button
             type="button"
             aria-label="Open live prototype"
-            className="bg-accent absolute bottom-4 left-4 z-10 inline-flex cursor-pointer items-center gap-1.5 rounded-full px-3 py-2 text-[13px] leading-none font-light text-[var(--espresso)]"
+            className="bg-accent absolute bottom-4 left-4 z-10 inline-flex cursor-pointer items-center gap-1.5 rounded-full px-3 py-2 text-[13px] leading-none font-light text-[var(--espresso)] transition-transform active:scale-[0.97] active:duration-100"
             onClick={(event) => {
               event.stopPropagation();
               openLive(shot.live!);

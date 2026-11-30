@@ -129,10 +129,14 @@ export default async function CaseStudyPage({
                           {section.images?.map((item) => {
                             if (Array.isArray(item)) {
                               const start = shotIndex;
+                              const cols =
+                                item.length === 2
+                                  ? "sm:grid-cols-2"
+                                  : "sm:grid-cols-3";
                               return (
                                 <div
                                   key={`${section.label}-row-${start}`}
-                                  className="grid grid-cols-1 gap-3 sm:grid-cols-3 xl:gap-4"
+                                  className={`grid grid-cols-1 gap-3 xl:gap-4 ${cols}`}
                                 >
                                   {item.map((shot) => {
                                     const index = shotIndex++;

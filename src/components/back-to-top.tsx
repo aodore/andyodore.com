@@ -69,7 +69,7 @@ export function BackToTop() {
         type="button"
         onClick={toTop}
         aria-label="Back to top"
-        className="bg-ink text-canvas hover:bg-ink/85 group relative grid size-12 cursor-pointer place-items-center rounded-full transition-colors xl:size-16"
+        className="bg-ink text-canvas hover:bg-ink/85 group relative grid size-12 cursor-pointer place-items-center rounded-full transition-[colors,transform] active:scale-[0.97] active:duration-100 xl:size-16"
       >
         <ArrowUpIcon className="size-6 xl:size-8" />
         {/* Sits above the control so it stays on screen at the bottom of the

@@ -505,316 +505,71 @@ export const caseStudies: CaseStudy[] = [
     },
     sections: [
       {
-        label: "At a glance",
         beforeClip: true,
-        facts: [
-          {
-            label: "Company & product",
-            value:
-              "Atlassian, Strategic Intelligence in the Strategy Collection (Focus, Talent, Align)",
-          },
-          {
-            label: "My role",
-            value:
-              "Lead Product Designer and sole designer. Owned design direction and execution; co-wrote the product strategy with the Head of Product.",
-          },
-          {
-            label: "Team",
-            value:
-              "Head of Product, PM, engineering leadership + 6 engineers, Strategy & Business Ops. Direct CEO visibility.",
-          },
-          {
-            label: "Timeline",
-            value:
-              "Started January 2026. V1 shared at TEAM ’26 in May; V2 ready for TEAM EU in October 2026.",
-          },
-          {
-            label: "Outcome",
-            value:
-              "CEO and Head of Product sign-off, six pilot customers, featured in the founder’s keynotes at TEAM ’26 and TEAM EU, and now the direction for the whole collection.",
-          },
-          {
-            label: "What I’m proudest of",
-            value:
-              "Asking for a week to pivot when the org wanted speed, and coming back with the direction that won the founder over.",
-          },
+        body: [
+          "Leaders told us V1 was too much, and they didn’t trust its data. I had to decide how an AI briefing could say less while proving more. I bet a week on a full pivot: one clear story first, the evidence beside it. That direction won over a skeptical founder and now leads the Strategy Collection.",
         ],
       },
       {
-        label: "The bet",
+        label: "At a glance",
+        beforeClip: true,
+        facts: [
+          { label: "My role", value: "Lead Product Designer, the only designer on the core product, January to October 2026" },
+          { label: "Outcome", value: "The direction for the Strategy Collection, with CEO sign-off and two founder keynotes" },
+        ],
+      },
+      {
+        label: "The product and its users",
         body: [
-          "Executives were steering on stale slide decks while the real signal sat in Jira and Confluence.",
-          "Strategic Intelligence serves three people. The executive makes the call, the portfolio leader signs the check, and operations leaders do the work day to day. The executive’s job to be done: continuously capture an accurate pulse of execution, so they can make confident decisions and course corrections without outdated decks or manual updates.",
+          "Strategic Intelligence is part of Atlassian’s Strategy Collection: a daily AI briefing on how the business is executing, built on the work already happening in Jira and Confluence. It serves three people: the executive who makes the call, the buyer who signs the check, and the operations leader who works in it every day. We designed for the executive first. His job is to keep an accurate pulse on execution, so he can change course without waiting on stale slide decks.",
         ],
         images: [shots.strategyPersonas, shots.strategyJob],
       },
       {
-        label: "Why now",
-        list: [
-          {
-            lead: "Atlassian already owns the execution layer.",
-            rest: "Over 300,000 organizations run their work in Jira and Confluence. The Teamwork Graph connects strategy to real-time execution without duplicate tracking.",
-          },
-          {
-            lead: "GenAI collapsed synthesis from weeks to seconds, but only with the right context.",
-            rest: "Pairing Rovo with the Teamwork Graph turns passive dashboards into proactive signals.",
-          },
-          {
-            lead: "Customers were ready.",
-            rest: "By late 2025, nearly a third of Atlassian’s top 200 Cloud customers had passed 25% AI adoption.",
-          },
-          {
-            lead: "Strategy is the roof of the System of Work.",
-            rest: "It is Atlassian’s path from collaboration vendor to executive strategy platform.",
-          },
-          {
-            lead: "The constraint:",
-            rest: "A pre-PMF product with a skeptical founder, a brittle backend, and no Teamwork Graph access in V1. Without a breakthrough, the collection was on life support.",
-          },
-        ],
-        images: [shots.strategyMoodboard],
-      },
-      {
-        label: "My role and leverage",
-        list: [
-          "Sole designer; owned design direction and execution end to end",
-          "Co-wrote the product strategy with the Head of Product",
-          "Drafted requirements with the PM in tandem with early explorations",
-          "Wrote and designed the Rovo skills that generate executive summaries, aligned to content standards",
-          "Directed other designers on local layout problems so I could hold breadth across the collection",
-          "Escalated to the Head of Design to secure time for the pivot",
-        ],
-        images: [shots.strategyForYou],
-      },
-      {
-        label: "Reframing",
-        body: "Leaders didn’t need a better dashboard. They needed a briefing.",
-        list: [
-          {
-            lead: "V0: An activity feed.",
-            rest: "It showed what happened but offered no insight or next step.",
-          },
-          {
-            lead: "V1: A smarter landing page.",
-            rest: "It led with an AI summary of focus-area health and sprinkled summaries through a traditional layout.",
-          },
-          {
-            lead: "What V1 taught us:",
-            rest: "Customers found it overwhelming and doubted where the data came from. Internal users said the same, and visible data gaps eroded trust further. At the same time, the industry was moving toward headless, AI-generated briefings. I pushed us to follow that shift on my own initiative; no one asked for it.",
-          },
-          {
-            lead: "Reframed as:",
-            rest: "A personalized, AI-powered briefing that helps leaders quickly understand what matters, why it matters, and where to go next.",
-          },
-        ],
-        images: [shots.strategyPhones, shots.strategySnapshot],
-      },
-      {
-        label: "Pivotal decisions",
+        label: "Without a breakthrough, the collection was on life support",
         body: [
-          {
-            lead: "1. Buy a week to get the pivot right",
-            rest: "Under CEO scrutiny, a second miss would have cost far more than a week.",
-          },
+          "Executives steer on slide decks that are stale by the time they arrive, while the real signal sits in Jira and Confluence. Atlassian owns that layer. The bet was turning it into a briefing a leader would actually read.",
+          "When I started, we were pre-PMF, with a skeptical founder, a brittle backend, and no access to the Teamwork Graph, Atlassian’s map of how work connects. Without a breakthrough, the collection was on life support.",
         ],
-        list: [
-          {
-            lead: "The decision:",
-            rest: "Pause and take one week to rethink the experience instead of iterating on V1.",
-          },
-          {
-            lead: "Options on the table:",
-            rest: "Polish V1 and hold the schedule; layer more AI into V1; pivot fully.",
-          },
-          {
-            lead: "What I chose and why:",
-            rest: "A time-boxed full pivot. V1’s problems were trust and overload, and incremental fixes wouldn’t solve either.",
-          },
-          {
-            lead: "Trade-off accepted:",
-            rest: "A week of schedule, and real nervousness across the org.",
-          },
-          {
-            lead: "How I got buy-in:",
-            rest: "Given the stakes, I took it to the Head of Design, who backed the time.",
-          },
-        ],
-        images: [
-          [
-            shots.strategyBriefingStand,
-            shots.strategyBriefingHeadline,
-            shots.strategyBriefingWeekly,
-          ],
-        ],
+        images: [shots.strategyMoodboard, shots.strategyForYou],
       },
       {
+        label: "V1 made the keynote, and it wasn’t working",
         body: [
-          {
-            lead: "2. Lead with the briefing, back it with evidence",
-            rest: "The summary answers what matters; the right column proves it.",
-          },
+          "V1, a landing page led by an AI summary, made the founder’s keynote at TEAM ’26. Then customers told us it was overwhelming and they doubted where the data came from. Polishing it wouldn’t fix either problem, and under CEO scrutiny, a second miss would cost far more than a week. Nobody asked me to change course. I took the case to the Head of Design and got a week to pivot fully.",
         ],
-        list: [
-          {
-            lead: "The decision:",
-            rest: "A two-column layout. The AI briefing sits on the left; insights, updates, dashboard, and recent activity sit on the right. All of it shipped mid-rebrand.",
-          },
-          {
-            lead: "Options on the table:",
-            rest: "Keep V1’s dashboard with AI sprinkled in; go chat-only; pair the briefing with evidence.",
-          },
-          {
-            lead: "What I chose and why:",
-            rest: "Pairing answered both V1 complaints. Leaders read one clear story first, and can check it against the source when they doubt it.",
-          },
-          {
-            lead: "Trade-off accepted:",
-            rest: "Less density. Putting the AI summary front and center replaced the item-by-item health readout with a more editorial read.",
-          },
-          {
-            lead: "How I got buy-in:",
-            rest: "This was the direction that changed the founder’s mind.",
-          },
-        ],
-        images: [
-          [
-            shots.strategyAgentSplit,
-            shots.strategyAgentDark,
-            shots.strategyAgentBoard,
-          ],
-        ],
+        images: [shots.strategyPhones, shots.strategySnapshot, [shots.strategyBriefingStand, shots.strategyBriefingHeadline, shots.strategyBriefingWeekly]],
       },
       {
+        label: "Leaders wanted a briefing, not a dashboard",
         body: [
-          {
-            lead: "3. Make Rovo the way in, everywhere",
-            rest: "Every insight became a conversation leaders could act on.",
-          },
+          "Two rounds of exploration and critique later, the answer was clear. The briefing leads on the left, and the evidence sits on the right. Leaders read one clear story first, which solved overload. When they doubt it, they check it against the source, which solved trust. We gave up density for clarity, and it was the direction that changed the founder’s mind.",
         ],
+        images: [[shots.strategyAgentSplit, shots.strategyAgentDark, shots.strategyAgentBoard]],
+      },
+      {
+        label: "An insight only matters if a leader acts on it",
+        body: [
+          "So every insight opens a thread with Rovo, Atlassian’s AI assistant, with actions like “Message [Name] about [topic].” Under usage-based pricing, more Rovo use means more revenue, which gave leadership a business reason to back the design. A headless version, shaped by a skill I wrote, brings the same briefing into the tools leaders already use.",
+        ],
+        images: [shots.strategyBriefingStable, shots.strategyMcp, shots.strategyMcpContinued],
+      },
+      {
+        images: [shots.strategyForYouLive, shots.strategyCursor],
+      },
+      {
+        label: "The founder got a direction to believe in",
         list: [
-          {
-            lead: "The decision:",
-            rest: "Recast each insight card as Rovo’s first message in a thread, with delegation actions like “Message [Name] about [topic].” Ship a headless MCP version, shaped by a skill, so the briefing reaches leaders outside the product.",
-          },
-          {
-            lead: "Options on the table:",
-            rest: "Static insight cards; Rovo as a side panel.",
-          },
-          {
-            lead: "What I chose and why:",
-            rest: "Insights are only useful if leaders act on them. Under Atlassian’s usage-based pricing, more Rovo usage also means more revenue.",
-          },
-          {
-            lead: "Trade-off accepted:",
-            rest: "Non-deterministic output. We accepted that insights would vary, and gave leaders controls to adjust them.",
-          },
-          {
-            lead: "How I got buy-in:",
-            rest: "Tying the design to the business model gave leadership a reason to back it beyond the UX.",
-          },
+          { lead: "Reach:", rest: "It’s the direction for the whole Strategy Collection, covering insight patterns, data viz, updates, and skills. Design leadership is taking the format to other collections." },
+          { lead: "Leadership:", rest: "CEO and Head of Product sign-off. Featured in the founder’s keynotes at TEAM ’26 and TEAM EU." },
+          { lead: "Customers:", rest: "Six pilot customers, a deliberately small group at the pre-PMF stage." },
         ],
-        images: [
-          shots.strategyBriefingStable,
-          shots.strategyMcp,
-          shots.strategyMcpContinued,
-        ],
+        after: "“Pure magic.” — Atlassian design leadership",
       },
       {
-        images: [shots.strategyForYouLive],
-      },
-      {
-        label: "The work",
-        cards: [
-          {
-            title: "AI summary",
-            points: [
-              "A daily pulse on the left side of the page: what’s off track and what’s going well, with explanations and evidence behind each point.",
-              "Leaders can use Rovo to dig into an issue and decide what to do about it, right from the summary.",
-              "I worked with content design to build the skills that structure each summary.",
-              "Leaders can pick an out-of-the-box format or create their own.",
-            ],
-          },
-          {
-            title: "Insight feed",
-            points: [
-              "A feed on the right side of the page mixes out-of-the-box insights with ones leaders create themselves.",
-              "Skills structure each insight so it’s easy to scan, even when the underlying AI output varies.",
-              "Each insight has a contextual action powered by Rovo. Leaders can change that action or ask their own question about the insight.",
-              "This was a new pattern at Atlassian. I drove its adoption across our product space and other teams at Atlassian.",
-              "It drives usage, which matters because Atlassian now charges by usage: more Rovo use means more revenue.",
-            ],
-          },
-          {
-            title: "Updates and dashboards",
-            points: [
-              "Organization updates are distilled into a few lines. Leaders can open the raw update and the connected updates it was built from.",
-              "As design lead, I set the direction for updates, then guided three designers to refine and execute it.",
-              "The feed also surfaces the latest changes in your dashboards and open work from across the Teamwork Collection.",
-            ],
-          },
-          {
-            title: "Create an insight from a single prompt",
-            points: [
-              "Leaders name an insight, set its goal, choose the sources it pulls from, and preview it before adding it to their feed.",
-              "Insights refresh daily and update within a session when the underlying data changes. They keep monitoring until the leader turns them off or changes them.",
-              "This is a new pattern for our collection, and I drove it as a core pattern for our teams to build on.",
-            ],
-          },
-        ],
-      },
-      {
-        label: "How I built it",
-        list: [
-          {
-            lead: "Code prototypes from the start:",
-            rest: "I was an early adopter of Replit and onboarded other designers with best practices. Two months later I moved to Cursor and did the same.",
-          },
-          {
-            lead: "AI for definition and ideation:",
-            rest: "Claude Code and Rovo shaped early product definition, ideation, visual exploration, and the briefing skills themselves.",
-          },
-          {
-            lead: "Prototypes that felt alive:",
-            rest: "Teamwork Graph data, plus mock data where it wasn’t available, made reviews feel like the real product.",
-          },
-          {
-            lead: "Figma where craft counts:",
-            rest: "I still used Figma for polish and structure. Clear structure kept the craft high and helped agents interpret the experience correctly.",
-          },
-          {
-            lead: "Motion:",
-            rest: "I created new motion patterns and extended them across the collection.",
-          },
-          {
-            lead: "It changed how I work:",
-            rest: "In a morning I can build out entire feature sets and logic to get feedback on, then scaffold and build the prototype that afternoon. Figma is saved for the moments that need a steady hand.",
-          },
-        ],
-        images: [shots.strategyCursor],
-      },
-      {
-        label: "Outcomes",
-        body: {
-          lead: "The work gave the founder a direction to believe in.",
-          rest: "",
-        },
-        list: [
-          {
-            lead: "Users:",
-            rest: "Six pilot customers, a deliberately small group at the pre-PMF stage.",
-          },
-          {
-            lead: "Business:",
-            rest: "Head of Product and CEO sign-off. Featured in the founder’s keynotes: V1 at Team ’26, V2 at Team EU. Built to drive Rovo usage under usage-based pricing.",
-          },
-          {
-            lead: "Org:",
-            rest: "Now the direction for the whole Strategy Collection: insight patterns, data viz, updates, brand extension, and skill creation. Design leadership is pushing the format to other Atlassian collections. Design leadership called it “pure magic,” praising the editorial two-column layout, charts that beat what’s in production today, and the restraint of cutting controls that didn’t matter.",
-          },
-          {
-            lead: "Reflection:",
-            rest: "Get real data into the design earlier. I designed for extensibility and non-deterministic content, but real data is unpredictable in ways mocks aren’t. A brittle backend and no Teamwork Graph access in V1 made earlier access impossible. Next time, I’d push harder to pressure-test with real scenarios sooner.",
-          },
+        label: "What I believe now",
+        body: [
+          "When the product isn’t right and the org wants speed, ask for time. A week felt expensive. A second miss would have cost the collection.",
         ],
       },
     ],
@@ -822,7 +577,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "post-office",
     title: "Post Office",
-    meta: "Redesigning how Atlassian talks to its users",
+    meta: "Rewriting how Atlassian talks to its users, while being asked to grow MAU",
     tags: ["Platform", "Design system", "Adopted company-wide"],
     company: "Atlassian",
     summary:
@@ -836,318 +591,71 @@ export const caseStudies: CaseStudy[] = [
     hero: shots.postOfficeHero,
     sections: [
       {
+        body: [
+          "Atlassian’s ten-year-old onboarding spotlight blocked users in 1,100+ places, and its conversion looked great because of it. I chose to remove the blocking layer, knowing the metric would drop. It did, and we held the line. Sentiment rose, Spotlight reached 100% adoption, and 16 teams now build on the system.",
+        ],
+      },
+      {
         label: "At a glance",
         facts: [
-          {
-            label: "Company / product:",
-            value:
-              "Atlassian, Post Office, the platform that orchestrates messaging across in-product, email, push, and chat",
-          },
-          {
-            label: "My role:",
-            value:
-              "Lead Product Designer for Post Office. Drove messaging guidance alignment across Atlassian, which led to the Courier pattern library.",
-          },
-          {
-            label: "Team:",
-            value:
-              "3 designers, a PM, a content designer, 20 engineers, 5 Atlassian Design System partners, and 8 design advocates across Atlassian",
-          },
-          {
-            label: "Timeline:",
-            value: "May 2025 to September 2025",
-          },
-          {
-            label: "Outcome:",
-            value:
-              "16 teams adopted the guidelines and pattern library. Spotlight replaced a decade-old component across 1,100+ usages. Experiments drove a +1.16% lift in D28 MAU.",
-          },
-          {
-            label: "What I’m proudest of:",
-            value:
-              "Holding the line on respecting users’ flow even when the short-term metrics dipped",
-          },
+          { label: "My role:", value: "Lead Product Designer for Post Office, Atlassian’s messaging platform, May to September 2025" },
+          { label: "Outcome:", value: "16 teams adopted the guidelines, and Spotlight replaced a ten-year-old component across 1,100+ usages" },
+        ],
+      },
+      {
+        label: "The product and its users",
+        body: [
+          "Post Office is the platform behind every message Atlassian sends: in-product, email, push, and chat. It has two sets of users. One is Atlassian’s customers, on the receiving end of every message. The other is the dozens of product and growth teams who build those messages to onboard, announce, and upsell. Every decision had to work for both.",
+        ],
+      },
+      {
+        label: "Every team built its own messages, and customers paid for it",
+        body: [
+          "Every team built its own messages. Customers got popovers fighting for the same screen, and so many messages that they opted out, and an opt-out is a channel you rarely get back. No one owned messaging end to end, so any fix had to work across dozens of teams without stalling their roadmaps.",
         ],
         images: [shots.postOfficeNoise],
       },
       {
-        label: "The bet",
+        label: "Fix the system, not the messages",
         body: [
-          {
-            lead: "Every team was building its own messages, and customers paid for it.",
-            rest: "",
-          },
-          "Atlassian sends messages across in-product surfaces, email, push, and chat, but each team built its own. Customers got fragmented designs, competing popovers, and message fatigue that led to opt-outs and eroded trust. Product teams kept rebuilding the same patterns from scratch.",
+          "I audited messages across Atlassian and ran a workshop with designers from across the company. Out of that came guidelines built on four principles: target precisely, don’t derail users, give users control, and work together. A Level of Attention framework makes teams justify volume before they turn it up. Courier, our pattern library on the design system, has fatigue controls built in.",
         ],
-        list: [
-          {
-            lead: "The constraint:",
-            rest: "No single team owned messaging end to end. Any fix had to work across dozens of product teams without stalling their roadmaps.",
-          },
-        ],
+        images: [shots.postOfficeCourier, shots.postOfficeAttention, shots.postOfficeMoments],
       },
       {
-        label: "My role and leverage",
-        body: {
-          lead: "I led design for Post Office, the platform other teams build messages on.",
-          rest: "",
-        },
-        list: [
-          "Lead Product Designer, working alongside 3 designers and a content designer",
-          "Drove alignment on messaging guidance across Atlassian, which became the foundation for the Courier pattern library",
-          "Ran growth experiments in Confluence with my cross-functional team",
-          "Kicked off and co-led the Spotlight redesign with the Atlassian Design System (ADS) team",
-          "Partnered with 8 design advocates across Atlassian, with weekly office hours reviewing partner teams’ messaging and experiment designs",
-        ],
-        images: [shots.postOfficeCourier],
-      },
-      {
-        label: "Reframing",
-        body: {
-          lead: "Stop fixing messages one at a time. Fix the system that makes them.",
-          rest: "",
-        },
-        list: [
-          {
-            lead: "As briefed:",
-            rest: "Clean up messaging problems as teams ran into them.",
-          },
-          {
-            lead: "What I saw:",
-            rest: "Without shared rules for when, where, and how loudly to message, every fix would fragment the same way.",
-          },
-          {
-            lead: "Reframed as:",
-            rest: "A system of guidelines, frameworks, and components that makes the right message the easiest one to build.",
-          },
-        ],
-      },
-      {
-        label: "Setting the rules",
+        label: "The rules came from a team chasing the same number",
         body: [
-          {
-            lead: "Guidelines first, components second.",
-            rest: "",
-          },
-          "I audited messages across Atlassian, then ran a workshop with designers from across the company. The result was the Messaging Guidelines (Message Maker Guidance), built on four principles:",
+          "My own team was running MAU experiments in Confluence the whole time. Writing rules against the tactics we were measured on was uncomfortable, and it’s why the guidelines held up: they came from a team chasing the same number as everyone else. Jira and Confluence now check every experiment against them before it ships.",
         ],
-        list: [
-          {
-            lead: "Target precisely:",
-            rest: "Reach only users who can act, based on role, lifecycle stage, and usage.",
-          },
-          {
-            lead: "Don’t derail users:",
-            rest: "Keep non-critical messages quiet and save high-attention patterns for critical moments.",
-          },
-          {
-            lead: "Give users control:",
-            rest: "Clear dismissal, snooze and opt-out, and “Why am I seeing this?” context.",
-          },
-          {
-            lead: "Work together:",
-            rest: "Route messages through Post Office so teams don’t collide.",
-          },
-        ],
-        after: "Two frameworks turned principles into decisions:",
-        afterList: [
-          {
-            lead: "Level of Attention framework:",
-            rest: "Matches channel and visual intensity to urgency, impact, and context.",
-          },
-          {
-            lead: "Objective-to-Component matrix:",
-            rest: "Maps each goal (onboarding, feature discovery, upsell, transactional) to approved components. Research showed upsells land better out of flow, so they go to side-nav banners or email rather than interrupting work.",
-          },
-        ],
-        images: [shots.postOfficeSpotlight],
+        images: [shots.postOfficeSpotlight, shots.postOfficeFlags, shots.postOfficeChannels],
       },
       {
-        label: "Testing the rules on ourselves",
+        label: "A ten-year-old purple box that three in four people dismissed",
         body: [
-          {
-            lead: "If we were chasing MAU this hard, imagine what every other growth team was doing.",
-            rest: "",
-          },
-          "While writing the guidelines, I was also running growth experiments in Confluence with my cross-functional team, toward the org-wide goal of increasing MAU.",
+          "For ten years, Atlassian’s onboarding spotlight was a “purple box.” It ran in 1,100+ places, blocked users until they clicked through, and three in four dismissed it. We rebuilt it as a non-blocking Spotlight. Jenny Lou and I embedded with the design system team for a sprint so they would own it long term. We migrated in waves, and AI tooling from Sam, my engineering partner, handled 20–30% of migrations without touching owning teams.",
         ],
-        list: [
-          {
-            lead: "Comment reply flag:",
-            rest: "When a user lingered on a page, a flag surfaced a comment on one of their docs. They could review it in context, then reply inline or from the notification. It produced only a minimal MAU lift.",
-          },
-          {
-            lead: "Next best action:",
-            rest: "At key moments, we promoted a suggested next step to turn engagement into action.",
-          },
-          {
-            lead: "More tests:",
-            rest: "We ran several other ideas against the same goal.",
-          },
-        ],
-        images: [shots.postOfficeFlags],
+        images: [shots.postOfficeOnboarding, shots.postOfficeHome, shots.postOfficeAcrossApps, shots.postOfficeFigma],
       },
       {
+        label: "Dismissals rose. We held the line.",
         body: [
-          {
-            lead: "The tension:",
-            rest: "We were pushed to grow MAU while writing rules meant to push back on exactly these tactics. Running the experiments ourselves showed us what growth teams across Atlassian were up against, and made the guidance far stronger for it.",
-          },
-          {
-            lead: "The result:",
-            rest: "Jira and Confluence became our closest partners, applying the guidelines to every experiment before it ships. Adoption grew to 16 teams across Atlassian.",
-          },
-        ],
-        images: [
-          shots.postOfficeChannels,
-          shots.postOfficeAttention,
-        ],
-      },
-      {
-        label: "Building Courier",
-        body: [
-          {
-            lead: "Turning the rules into components any team could pick up.",
-            rest: "",
-          },
-          "The guidelines became Courier, the Post Office pattern library of ADS-compliant popovers (modals, spotlights, flags, Rovo nudges) and embedded patterns (side-nav banners, onboarding modules). Fatigue controls like cooldowns, frequency caps, and expiration are built in, so users stop seeing dismissed or stale messages.",
-        ],
-        images: [shots.postOfficeMoments],
-      },
-      {
-        label: "The Spotlight challenge",
-        body: [
-          {
-            lead: "Spotlight was where the rules met their hardest test.",
-            rest: "",
-          },
-          "Of all the components in Courier, Spotlight needed the most work, so we fast-tracked it. The “purple box” had been Atlassian’s onboarding spotlight for more than 10 years. It ran across 1,100+ usages in hundreds of variants, blocked users until they clicked through or dismissed it, and three in four users dismissed it. It broke nearly every principle we had just written.",
-        ],
-        images: [shots.postOfficeOnboarding, shots.postOfficeHome],
-      },
-      {
-        label: "Rebuilding Spotlight: pivotal decisions",
-        body: [
-          {
-            lead: "1. Graduate teams over time instead of converting everything at once",
-            rest: "Hundreds of variants couldn’t be fixed in one move.",
-          },
-        ],
-        list: [
-          {
-            lead: "The decision:",
-            rest: "Audit every Spotlight instance with engineering, then move teams onto the new component in waves.",
-          },
-          {
-            lead: "Options on the table:",
-            rest: "Convert every instance at once; leave the old component and only use the new one going forward; audit and migrate team by team.",
-          },
-          {
-            lead: "What I chose and why:",
-            rest: "A wholesale swap was too risky across hundreds of variants no one fully understood. An audit first made the scope visible and the migration safe.",
-          },
-          {
-            lead: "Trade-off accepted:",
-            rest: "A longer tail, with old and new running side by side for a while.",
-          },
-          {
-            lead: "How it scaled:",
-            rest: "My engineering partner led AI-assisted tooling that sped up the audit and handled 20–30% of migrations without contacting owning teams. An EngHealth campaign drove 70% completion by the deadline.",
-          },
-        ],
-        images: [shots.postOfficeAcrossApps],
-      },
-      {
-        body: [
-          {
-            lead: "2. Let the design system team own the component",
-            rest: "Design could drive adoption, but only a platform team could assemble it.",
-          },
-        ],
-        list: [
-          {
-            lead: "The decision:",
-            rest: "Build Spotlight inside ADS instead of shipping it from Post Office.",
-          },
-          {
-            lead: "Options on the table:",
-            rest: "Post Office builds and maintains it; ADS owns it with Post Office driving design and adoption.",
-          },
-          {
-            lead: "What I chose and why:",
-            rest: "A cross-cutting change across hundreds of instances needed platform engineering behind it. Jenny Lou and I embedded with the ADS team for a sprint and aligned on shared governance up front.",
-          },
-          {
-            lead: "Trade-off accepted:",
-            rest: "Waiting on ADS bandwidth. It couldn’t ship in time for Team ’25.",
-          },
-          {
-            lead: "How I got buy-in:",
-            rest: "Proposing a clear split: ADS owns the component long term; we bring design, guidelines, and adoption.",
-          },
-        ],
-        images: [shots.postOfficeFigma],
-      },
-      {
-        body: [
-          {
-            lead: "3. Flexible on form, firm on behavior",
-            rest: "The old spotlight converted because it trapped people.",
-          },
-        ],
-        list: [
-          {
-            lead: "The decision:",
-            rest: "Remove the blocking layer that forced users to click through or dismiss, even though conversion numbers would drop.",
-          },
-          {
-            lead: "Options on the table:",
-            rest: "Keep blocking to protect metrics; make everything configurable; hold the principles and flex on the rest.",
-          },
-          {
-            lead: "What I chose and why:",
-            rest: "The legacy component’s conversion was an artifact of blocking, not user intent. We welcomed changes like Trello’s new button color when testing and metrics showed a need, but pushed back when they wanted to block dismissal again.",
-          },
-          {
-            lead: "Trade-off accepted:",
-            rest: "Dismissals rose once users could scroll past.",
-          },
-          {
-            lead: "How it paid off:",
-            rest: "Users saw fewer, better-targeted spotlights, and customer sentiment improved in rolling research.",
-          },
+          "Then dismissals went up. On a dashboard, it looked like we’d made it worse, and Trello asked to block dismissal again. But the old conversion rate had been trapping people, not measuring intent. We stayed flexible on form and firm on behavior: yes to Trello’s button color, no to the trap. Rolling research showed fewer, better-targeted spotlights, and sentiment improved.",
         ],
         images: [shots.postOfficeUsage],
       },
       {
-        label: "Outcomes",
-        body: {
-          lead: "Other teams build on it now.",
-          rest: "",
-        },
+        label: "Other teams build on it now",
         list: [
-          {
-            lead: "Users:",
-            rest: "Customer sentiment improved in rolling research after the non-blocking Spotlight launched.",
-          },
-          {
-            lead: "Business:",
-            rest: "Experiments run on the system drove a statistically significant +1.16% lift in D28 MAU, about 15,900 annualized incremental users.",
-          },
-          {
-            lead: "Org:",
-            rest: "16 teams across Atlassian adopted the guidelines and pattern library, with Jira and Confluence applying them before every experiment ships. Spotlight reached 100% adoption across 1,100+ usages, and ADS owns it long term.",
-          },
+          { lead: "Reach:", rest: "16 teams adopted the guidelines and pattern library. Jira and Confluence check every experiment against them." },
+          { lead: "Spotlight:", rest: "100% adoption across 1,100+ usages, owned long term by the design system team." },
+          { lead: "Users:", rest: "Customer sentiment improved after the non-blocking launch." },
+          { lead: "Business:", rest: "Email social proof and personalization experiments drove a statistically significant +1.16% lift in D28 MAU, about 15,900 annualized users." },
         ],
       },
       {
-        label: "Reflection",
+        label: "What I believe now",
         body: [
-          {
-            lead: "Pair the numbers with qualitative research from the start.",
-            rest: "",
-          },
-          "We started from quantitative data, which told only half the story. When dismissals rose, the metrics looked worse, even though users’ needs were being met. We only captured sentiment later. Next time, I’d run qualitative testing from day one so the team could see both sides of the trade-off as it happened.",
+          "A metric that drops when you stop trapping people was never measuring intent. Pair the numbers with qualitative research from day one, so the team sees both sides of the trade-off as it happens.",
         ],
       },
     ],
@@ -1156,7 +664,7 @@ export const caseStudies: CaseStudy[] = [
     slug: "campaign-manager",
     title: "Campaign Manager",
     meta: "Turning retailer marketing into a $192M self-serve business",
-    tags: ["0-to-1", "Marketplace platform", "$192M attributed GMV"],
+    tags: ["0-to-1", "Marketplace platform", "$192M GMV"],
     company: "Instacart",
     summary:
       "A self-serve campaign builder for Instacart retailers that grew to $192M in gross merchandising value with 100% retailer adoption.",
@@ -1169,297 +677,65 @@ export const caseStudies: CaseStudy[] = [
     hero: shots.campaignHero,
     sections: [
       {
+        body: [
+          "Our org leader wanted retailer marketing folded into Ads Manager. Research with 20 merchandisers showed they weren’t advertisers, so I made the case for their own front end on the shared ads backend. It shipped on a two-week design clock and grew to $192M in GMV against a $136M goal.",
+        ],
+      },
+      {
         label: "At a glance",
         facts: [
-          {
-            label: "Company / product:",
-            value:
-              "Instacart, Campaign Manager (now the self-serve tier of Instacart Marketing Solutions)",
-          },
-          {
-            label: "My role:",
-            value:
-              "Staff Product Designer and design lead. Owned the end-to-end experience, set the vision, and shaped the roadmap from MVP to platform.",
-          },
-          {
-            label: "Team:",
-            value:
-              "About 6 PMs, a handful of engineering managers, 30+ engineers including data science, 4 designers, plus UX research and content design",
-          },
-          {
-            label: "Partners:",
-            value:
-              "CEO Fidji Simo and the C-suite, retailer ops, and 4 adjacent product teams",
-          },
-          {
-            label: "Timeline:",
-            value: "Late 2022 to 2024, about 1.5 years",
-          },
-          {
-            label: "Outcome:",
-            value: "$192M in GMV against a $136M goal",
-          },
-          {
-            label: "What I’m proudest of:",
-            value:
-              "Using research to give retailers a front end of their own, built on the ads backend",
-          },
+          { label: "My role:", value: "Staff Product Designer and design lead, late 2022 to 2024" },
+          { label: "Outcome:", value: "$192M in GMV against a $136M goal" },
         ],
-        images: [shots.campaignOffers],
       },
       {
-        label: "The bet",
+        label: "The product and its users",
         body: [
-          {
-            lead: "Customers were leaving over price, and retailers had no way to respond on their own.",
-            rest: "",
-          },
-          "Grocery prices were up 10.9% year over year, and cost was the top reason customers left Instacart. Retailers needed ways to help shoppers save and keep them coming back. Instacart needed retailers to fund their own campaigns. Done right, both sides would win.",
-          "The legacy Unata tooling stood in the way:",
-        ],
-        list: [
-          {
-            lead: "Manual:",
-            rest: "An ops team set up campaigns on each retailer’s behalf, through a multi-step process that overwhelmed everyone.",
-          },
-          {
-            lead: "Disconnected:",
-            rest: "Retailers jumped between tools, and the backend wasn’t connected to the new data pipeline.",
-          },
-          {
-            lead: "No reporting:",
-            rest: "Retailers couldn’t tell whether their spend was working, so they didn’t trust promotions.",
-          },
-          {
-            lead: "The constraint:",
-            rest: "After a strong C-suite review in late 2022, the CEO asked us to ship by January 2023. That left design about two weeks for the end-to-end experience, on a design system built mostly for the consumer app, amid a debate over whether to build inside the existing ads tool.",
-          },
-        ],
-      },
-      {
-        label: "My role and leverage",
-        body: {
-          lead: "I shaped the roadmap, not just the screens.",
-          rest: "",
-        },
-        list: [
-          "Led design end to end, from MVP through the full platform",
-          "Used research to settle where to build, and shaped the roadmap from MVP to platform",
-          "Ran a two-week vision sprint that set the direction for the storefront builder",
-          "Mentored the senior designer who executed the storefront builder",
-          "Coordinated with 4 adjacent product teams, with designers across the space meeting almost daily",
-          "Carried patterns across the platform org, alongside data visualization and navigation updates",
+          "Campaign Manager is the self-serve tool retailers on Instacart use to run offers and campaigns. Its users are retailers’ merchandisers, marketers, and eComm managers, whose job is to win shoppers and keep them coming back. Shoppers see the results on the retailer’s storefront and across Instacart. And Instacart needed retailers to fund those savings themselves.",
         ],
         images: [shots.campaignModel],
       },
       {
-        label: "Reframing",
-        body: {
-          lead: "The tools were archaic, but that wasn’t the real problem. Retailers were cut off from the results of their own decisions.",
-          rest: "",
-        },
-        list: [
-          {
-            lead: "As briefed:",
-            rest: "Replace the legacy campaign tooling.",
-          },
-          {
-            lead: "What I saw:",
-            rest: "Retailers couldn’t see what a campaign would look like on their storefront, couldn’t understand its impact through data, and couldn’t customize it at all.",
-          },
-          {
-            lead: "Reframed as:",
-            rest: "Connect every retailer decision to what shoppers see and what it earns, from setup to storefront to results.",
-          },
+        label: "Retailers couldn’t tell whether their spend worked, so they didn’t fund it",
+        body: [
+          "Instacart needed retailers to fund shopper savings themselves. But an ops team set up every campaign by hand, and with no reporting, retailers couldn’t tell whether their spend worked, so they didn’t trust promotions. The real problem wasn’t old tools. Retailers were cut off from the results of their own decisions.",
         ],
-        images: [shots.campaignTablet],
+        images: [shots.campaignOffers],
       },
       {
-        label: "Pivotal decisions",
+        label: "Merchandising isn’t advertising, even on the same plumbing",
         body: [
-          {
-            lead: "1. Ship three templates in two weeks",
-            rest: "Nail the core use cases before scaling.",
-          },
-        ],
-        list: [
-          {
-            lead: "The decision:",
-            rest: "Launch the MVP with 3 curated templates, constrained editing, and basic reporting.",
-          },
-          {
-            lead: "Options on the table:",
-            rest: "A broad feature set at launch; a narrow, research-backed MVP.",
-          },
-          {
-            lead: "What I chose and why:",
-            rest: "Research and data from the old tooling pointed to three campaign types retailers used most. Getting those right would prove the model before we scaled.",
-          },
-          {
-            lead: "Trade-off accepted:",
-            rest: "No live previews, since rendering them was too heavy a technical lift. That pushed design to find other ways to give retailers confidence before launch.",
-          },
-          {
-            lead: "How it played out:",
-            rest: "The MVP met the CEO’s January 2023 deadline as a pilot with 4 retailers across 3 regions.",
-          },
+          "The ads team and our org leader wanted to fold it into Ads Manager, since one tool is more efficient than two. With my researcher, I interviewed about 20 merchandisers and marketers across 5 retailers. Merchandising isn’t advertising: different people run it, with different goals. But the plumbing underneath (targeting, budgeting, billing) overlapped heavily. So retailers got their own front end on the ads backend. That kept the efficiency the ads team wanted and turned the debate from efficiency to user needs.",
         ],
         images: [shots.campaignMvp],
       },
       {
+        label: "Two weeks, three templates, and a build I wouldn’t ship",
         body: [
-          {
-            lead: "2. Give retailers their own front end, on the ads backend",
-            rest: "Research showed retailers were a different user, but the plumbing was the same.",
-          },
+          "Two weeks meant three research-backed templates (acquire, grow basket, win back) and no live previews. Then, weeks before launch, the build came back and it didn’t match the design. Engineering was stretched, and the easy call was to ship and fix it later. I flagged it as not shippable, aligned partners on the bar, and paired with our best front-end engineers down to the CSS. We hit January with a pilot of 4 retailers.",
         ],
+        images: [shots.campaignTablet, shots.campaignFramework, [shots.campaignName, shots.campaignTargeting], shots.campaignOffer],
+      },
+      {
+        label: "Retailers should see what shoppers will see",
+        body: [
+          "While engineering built the MVP, I ran a two-week vision sprint told as a story: a merchandiser building a Mother’s Day campaign and seeing exactly what shoppers would see. It became the team’s backlog and the foundation for our white-label storefront builder. I set its vision and mentored Karol, a senior designer, who executed it.",
+        ],
+        images: [shots.campaignVision, shots.campaignStorefront, shots.campaignBanner, shots.campaignPromote],
+      },
+      {
+        label: "From a four-retailer pilot to a product line",
         list: [
-          {
-            lead: "The decision:",
-            rest: "Build the retailer experience on the new retailer platform, powered by the existing ads backend.",
-          },
-          {
-            lead: "Options on the table:",
-            rest: "Consolidate into Ads Manager, which the ads team and org leader favored for efficiency; build everything separately; a new front end on shared backend capabilities.",
-          },
-          {
-            lead: "What I chose and why:",
-            rest: "Interviews with about 20 merchandisers, marketers, and eComm managers across 5 retailers showed merchandising isn’t advertising. Different people run it, with different goals and outcomes. But mapping the underlying capabilities, like targeting, incentives, budgeting, and billing, showed heavy overlap with ads. So we married both worlds.",
-          },
-          {
-            lead: "Trade-off accepted:",
-            rest: "Coordinating front-end and backend work across two teams.",
-          },
-          {
-            lead: "How I got buy-in:",
-            rest: "With my researcher and cross-functional partners, I shifted the conversation from efficiency to user needs. Reusing the backend kept the efficiency the ads team wanted and let us hit the timeline.",
-          },
+          { lead: "Business:", rest: "$192M in GMV against a $136M goal, with a 7.9x return on ad spend." },
+          { lead: "Shoppers:", rest: "2.2M orders used offers, saving $24M." },
+          { lead: "Org:", rest: "It became the self-serve tier of Instacart Marketing Solutions, and Ads Manager adopted our progressive disclosure patterns." },
         ],
-      },
-      {
-        body: [
-          {
-            lead: "3. Hold the quality bar before launch",
-            rest: "What was built didn’t match what was designed.",
-          },
-        ],
-        list: [
-          {
-            lead: "The decision:",
-            rest: "Flag the build as not shippable and lead a major QA effort before launch.",
-          },
-          {
-            lead: "Options on the table:",
-            rest: "Ship and fix later; close the gap before launch.",
-          },
-          {
-            lead: "What I chose and why:",
-            rest: "Retailers would judge a brand-new product on its first impression.",
-          },
-          {
-            lead: "Trade-off accepted:",
-            rest: "No launch delay, but it took cross-functional alignment and time from an engineering team that was already stretched.",
-          },
-          {
-            lead: "How I got buy-in:",
-            rest: "I aligned cross-functional partners on the bar, then paired with our best front-end engineers, joining code reviews down to the CSS until the build met it.",
-          },
-        ],
-        images: [shots.campaignVision],
-      },
-      {
-        label: "Setting the vision",
-        body: [
-          {
-            lead: "While engineering built the MVP, I stepped back to design where we were going.",
-            rest: "",
-          },
-          "I ran a two-week vision sprint fueled by our team’s generative research, and told it as a story: a merchandising manager building a Mother’s Day campaign. It imagined one hub for marketing and merchandising campaigns, live storefront previews, a campaign calendar to avoid conflicts, and collaboration with comments and approvals. It wasn’t airtight, but it pushed creative boundaries and gave the team a backlog it kept building from. Its biggest outcome was the foundation for our white-label storefront builder.",
-        ],
-      },
-      {
-        label: "The work",
-        body: [
-          {
-            lead: "Low floor, high ceiling.",
-            rest: "",
-          },
-          "The hardest design problem was serving both ends: a one-click template for a busy retailer, and full control for a sophisticated one. We started backwards, designing exact solutions for each template before unpacking the custom features retailers would eventually want. So the real work happened as we built: each template and each round of feedback showed which features needed to extend. We mapped how each campaign step depends on the ones before it, so the system could nudge retailers away from weak choices or block harmful ones. Progressive disclosure tied it together, letting every retailer start simple and go deeper only when they needed to.",
-          {
-            lead: "Campaign flow:",
-            rest: "Objective, setup, targeting, offer, promote, insights. One path from idea to results.",
-          },
-          {
-            lead: "Guardrails:",
-            rest: "Hard and soft dependencies between steps.",
-          },
-        ],
-        images: [shots.campaignFramework],
-      },
-      {
-        label: "Templates to custom",
-        body:
-          "Start from a template, customize a campaign, or build creative from scratch.",
-        images: [
-          shots.campaignName,
-          shots.campaignTargeting,
-        ],
-      },
-      {
-        label: "Adapt design system",
-        body:
-          "While this was happening, our design system was maturing, and we pressure tested our flows and components.",
-        images: [shots.campaignOffer],
-      },
-      {
-        label: "Storefront builder",
-        body:
-          "A visual editor showing campaigns on white-label and marketplace storefronts, so retailers see what shoppers will see.",
-        images: [
-          shots.campaignStorefront,
-          shots.campaignBanner,
-          shots.campaignPromote,
-        ],
-      },
-      {
-        label: "Insights",
-        body:
-          "Reporting built into the flow, so retailers know whether their spend works.",
         images: [shots.campaignInsights],
       },
       {
-        label: "Outcomes",
-        body: {
-          lead: "From a 4-retailer pilot to an official product line.",
-          rest: "",
-        },
-        list: [
-          {
-            lead: "Retailers:",
-            rest: "277 retailers ran offers, 223 offers were created with self-serve tooling, and 56% of retailers ran more than one. Up to 10% higher retention and 70% more first-time customers.",
-          },
-          {
-            lead: "Shoppers:",
-            rest: "2.2M orders used offers, saving customers $24M.",
-          },
-          {
-            lead: "Business:",
-            rest: "$192M in GMV against a $136M goal, a 7.9x return on ad spend, and $6M in retailer funding.",
-          },
-          {
-            lead: "Org:",
-            rest: "Campaign Manager became the self-serve tier of Instacart Marketing Solutions, alongside managed and strategic partnership tiers. The vision sprint became the foundation for the storefront builder, and Ads Manager adopted the progressive disclosure patterns.",
-          },
-        ],
-      },
-      {
-        label: "Reflection",
+        label: "What I believe now",
         body: [
-          {
-            lead: "Push harder on the design system earlier.",
-            rest: "",
-          },
-          "The design system was new and built mostly for the consumer app. I used its foundation while pushing for new patterns, and some of what we inherited felt clunky. We landed in a good place as the system matured for the platform, but I’d push on those gaps sooner.",
+          "When the org argues efficiency, let users break the tie. The research didn’t just win the debate. It kept the efficiency anyway.",
         ],
       },
     ],

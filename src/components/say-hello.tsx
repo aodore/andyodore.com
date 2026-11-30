@@ -6,7 +6,7 @@ export function SayHello() {
   return (
     <a
       href="mailto:aodore@gmail.com"
-      className="hover:bg-ink/8 flex h-8 items-center gap-1 rounded-full px-3 font-medium whitespace-nowrap transition-colors"
+      className="hover:bg-ink/8 flex h-8 items-center gap-1 rounded-full px-3 font-medium whitespace-nowrap transition-[colors,transform] active:scale-[0.97] active:duration-100"
     >
       {/* Geist sits high in its line box at this size, so the label
           needs a nudge to read as centered against the arrow. */}

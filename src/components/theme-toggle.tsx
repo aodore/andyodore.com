@@ -29,7 +29,7 @@ export function ThemeToggle() {
     <button
       type="button"
       onClick={toggle}
-      className="text-ink hover:bg-ink/8 group relative grid size-8 cursor-pointer place-items-center rounded-full transition-colors"
+      className="text-ink hover:bg-ink/8 group relative grid size-8 cursor-pointer place-items-center rounded-full transition-[colors,transform] active:scale-[0.97] active:duration-100"
     >
       <SunIcon className="theme-face-sun size-4" />
       <MoonIcon className="theme-face-moon text-muted size-4" />

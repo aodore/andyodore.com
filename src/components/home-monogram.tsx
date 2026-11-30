@@ -103,7 +103,7 @@ export function HomeMonogram() {
 
     function exitMs() {
       const styles = getComputedStyle(document.documentElement);
-      const dur = parseFloat(styles.getPropertyValue("--stagger-dur")) || 500;
+      const dur = parseFloat(styles.getPropertyValue("--stagger-dur")) || 350;
       const gap = parseFloat(styles.getPropertyValue("--stagger-stagger")) || 40;
       const n = document.querySelectorAll("#site-shell .t-stagger-line").length;
       return dur + Math.max(0, n - 1) * gap;

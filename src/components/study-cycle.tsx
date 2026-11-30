@@ -53,7 +53,7 @@ function CycleLink({
     <Link
       href={caseStudyHref(slug)}
       aria-label={label}
-      className={`bg-ink text-canvas grid size-11 place-items-center rounded-full motion-safe:transition-transform motion-safe:duration-300 xl:size-14 ${
+      className={`bg-ink text-canvas grid size-11 place-items-center rounded-full motion-safe:transition-transform motion-safe:duration-300 motion-safe:active:scale-[0.97] motion-safe:active:duration-100 xl:size-14 ${
         isPrevious
           ? "motion-safe:hover:-translate-x-1"
           : "motion-safe:hover:translate-x-1"

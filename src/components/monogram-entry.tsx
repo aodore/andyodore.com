@@ -62,7 +62,7 @@ const POST_SINK_MS = 820;
 /** Long enough for the monogram to vanish into the box before the floor goes. */
 const POST_MS = POST_HOLD_MS + POST_SINK_MS;
 /** The cream stage falling out the bottom of the viewport. */
-const DROP_MS = 720;
+const DROP_MS = 400;
 /** The chosen canvas fading in over the empty frame. */
 const WIPE_MS = 640;
 /** Home stagger playing on the color that just landed. */

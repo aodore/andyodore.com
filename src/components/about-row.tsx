@@ -6,7 +6,7 @@ export function AboutRow({
   children: React.ReactNode;
 }) {
   return (
-    <section className="grid gap-y-3 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.75fr)] lg:gap-x-10 xl:grid-cols-[516px_minmax(0,900px)] xl:gap-x-0">
+    <section className="grid gap-y-3 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.75fr)] lg:gap-x-10 xl:grid-cols-[516px_minmax(0,900px)] xl:gap-x-4">
       {label ? (
         <h2 className="t-stagger-line text-accent text-lg leading-tight font-medium xl:text-2xl">
           {label}
